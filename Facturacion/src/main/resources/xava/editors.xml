@@ -1,0 +1,25 @@
+<?xml version = "1.0" encoding = "ISO-8859-1"?>
+ 
+<!DOCTYPE editors SYSTEM "dtds/editors.dtd">
+
+<!-- 
+Learn how to define your own editor at: 
+https://www.openxava.org/OpenXavaDoc/docs/customizing_en.html 
+-->
+ 
+<editors>
+
+	<!--  
+	To try YourEditor uncomment the code below 
+	and annotate your property with @Editor("YourEditor")
+	
+ 	<editor name="YourEditor" url="yourEditor.jsp"/>
+ 	-->
+
+	<editor url="dateCalendarEditor.jsp">
+		<formatter class="org.openxava.formatters.LocalDateFormatter" />
+		<list-formatter class="ni.edu.uam.Facturacion.formatters.DeadlineDateListFormatter" />
+		<for-model-property model="Issue" property="plannedFor" />
+	</editor>
+ 	
+</editors>

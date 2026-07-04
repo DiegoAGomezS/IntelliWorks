@@ -1,0 +1,10 @@
+# Default ignored files
+/../../Download./.idea/shelf/
+/../../Download./.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../Download./.idea/httpRequests/
+# Ignored default folder with query files
+/../../Download./.idea/queries/
+# Datasource local storage ignored files
+/../../Download./.idea/dataSources/
+/../../Download./.idea/dataSources.local.xml
